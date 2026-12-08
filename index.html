@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gumbicp coding — Custom software, drawn to your spec</title>
+  <meta id="metaDesc" name="description" content="One-person studio building web apps, internal tools, and automations for people and small businesses. You describe the job; I draw the plan and build it." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23101830'/%3E%3Cpath d='M11 22l10-12' stroke='%23FFD23F' stroke-width='3'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#F1F3F6">
+  <meta id="ogTitle" property="og:title" content="Gumbicp coding — Custom software, drawn to your spec">
+  <meta id="ogDesc" property="og:description" content="One-person studio building web apps, internal tools, and automations for people and small businesses.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <aside class="rail" aria-hidden="true">
+    <span class="rail-ruler"></span>
+    <span class="rail-label" data-i18n="rail">Gumbicp coding — custom app studio</span>
+  </aside>
+
+  <header class="topbar" id="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top" aria-label="Gumbicp/coding, home" data-i18n-aria="brand.home">
+        Gumbicp<span class="brand-sub">/coding</span>
+      </a>
+      <nav class="nav" aria-label="Primary" data-i18n-aria="nav.label">
+        <a href="#build" data-i18n="nav.build">What I build</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#work" data-i18n="nav.examples">Examples</a>
+        <div class="lang" role="group" aria-label="Language" data-i18n-aria="lang.label">
+          <button type="button" class="lang-btn" data-set-lang="pl" aria-pressed="false">PL</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+        </div>
+        <a class="nav-mail" href="mailto:myslaw@gmx.com?subject=Project%20brief%20%E2%80%94%20Gumbicp%20coding" data-i18n="nav.email">Email me</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#build" data-i18n="nav.build">What I build</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#work" data-i18n="nav.examples">Examples</a>
+      <a href="#contact" data-i18n="nav.email">Email me</a>
+      <div class="lang lang-mobile" role="group" aria-label="Language" data-i18n-aria="lang.label">
+        <button type="button" class="lang-btn" data-set-lang="pl" aria-pressed="false">PL</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <h1 data-i18n-html="hero.title">Custom software,<br>drawn to <span class="mark">your spec</span>.</h1>
+          <p class="hero-lede" data-i18n="hero.lede">
+            I’m Gumbicp coding — a one-person studio building web apps, internal tools,
+            and small automations. You describe the job; I plan it, build it, and hand
+            over something that works.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="mailto:myslaw@gmx.com?subject=Project%20brief%20%E2%80%94%20Gumbicp%20coding" data-i18n="hero.cta1">Start a project</a>
+            <a class="btn btn-line" href="#work" data-i18n="hero.cta2">See app examples</a>
+          </div>
+          <p class="hero-note" data-i18n="hero.note">One-person studio. Usual reply within 1–2 working days.</p>
+        </div>
+
+        <figure class="hero-figure">
+          <svg class="blueprint" viewBox="0 0 640 600" role="img" aria-labelledby="bpTitle bpDesc">
+            <title id="bpTitle" data-i18n="bp.title">A custom app, planned like a technical drawing</title>
+            <desc id="bpDesc" data-i18n="bp.desc">A wireframe dashboard surrounded by dimension lines, with notes marking it as built from a brief and fitted to a workflow.</desc>
+            <defs>
+              <pattern id="bpGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+                <path d="M16 0H0V16" fill="none" stroke="rgba(16,24,48,.055)" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="640" height="600" fill="url(#bpGrid)"/>
+
+            <g class="bp-reg" stroke="rgba(16,24,48,.35)" stroke-width="1">
+              <path d="M40 52h16M48 44v16"/><path d="M584 52h16M592 44v16"/>
+              <path d="M40 548h16M48 540v16"/><path d="M584 548h16M592 540v16"/>
+            </g>
+
+            <g class="bp-dim">
+              <path class="bp-draw bp-d1" pathLength="1" d="M110 82H490" stroke="var(--ink-soft)" stroke-width="1"/>
+              <path d="M110 74v16M490 74v16" stroke="var(--ink-soft)" stroke-width="1"/>
+              <path d="M110 82l9-4v8zM490 82l-9-4v8z" fill="var(--ink-soft)"/>
+              <text x="300" y="66" text-anchor="middle" class="bp-note" data-i18n="bp.dimtop">one app, fitted to your workflow</text>
+            </g>
+
+            <g class="bp-dim">
+              <path class="bp-draw bp-d2" pathLength="1" d="M82 120V450" stroke="var(--ink-soft)" stroke-width="1"/>
+              <path d="M74 120h16M74 450h16" stroke="var(--ink-soft)" stroke-width="1"/>
+              <path d="M82 120l-4 9h8zM82 450l-4-9h8z" fill="var(--ink-soft)"/>
+              <text x="64" y="285" text-anchor="middle" transform="rotate(-90 64 285)" class="bp-note" data-i18n="bp.dimleft">built from your brief</text>
+            </g>
+
+            <g>
+              <rect x="110" y="120" width="380" height="330" rx="6" fill="#FBFCFD" stroke="var(--ink)" stroke-width="1.4"/>
+              <path d="M110 152H490" stroke="var(--line-strong)"/>
+              <rect x="126" y="130" width="170" height="14" rx="7" fill="none" stroke="var(--line-strong)"/>
+              <text x="136" y="140.5" class="bp-mini" data-i18n="bp.url">your-app / overview</text>
+              <path d="M190 152V450" stroke="var(--line-strong)"/>
+
+              <g stroke="var(--line-strong)" fill="none">
+                <rect x="126" y="168" width="12" height="12" rx="2"/>
+                <rect x="126" y="196" width="12" height="12" rx="2"/>
+                <rect x="126" y="224" width="12" height="12" rx="2"/>
+                <rect x="126" y="252" width="12" height="12" rx="2"/>
+                <path d="M146 174h30M146 202h24M146 230h32M146 258h20"/>
+              </g>
+
+              <rect x="206" y="168" width="96" height="9" rx="2" fill="var(--ink)"/>
+              <rect x="206" y="185" width="64" height="4" rx="2" fill="rgba(16,24,48,.18)"/>
+
+              <g>
+                <rect x="206" y="206" width="84" height="46" rx="3" fill="#fff" stroke="var(--line-strong)"/>
+                <rect x="216" y="216" width="28" height="4" rx="2" fill="rgba(16,24,48,.25)"/>
+                <rect x="216" y="228" width="46" height="8" rx="2" fill="var(--ink)"/>
+              </g>
+              <g>
+                <rect x="298" y="206" width="84" height="46" rx="3" fill="var(--marker)" stroke="var(--ink)" stroke-width="1.2"/>
+                <rect x="308" y="216" width="28" height="4" rx="2" fill="rgba(16,24,48,.55)"/>
+                <rect x="308" y="228" width="50" height="8" rx="2" fill="var(--ink)"/>
+              </g>
+              <g>
+                <rect x="390" y="206" width="84" height="46" rx="3" fill="#fff" stroke="var(--line-strong)"/>
+                <rect x="400" y="216" width="28" height="4" rx="2" fill="rgba(16,24,48,.25)"/>
+                <rect x="400" y="228" width="40" height="8" rx="2" fill="var(--ink)"/>
+              </g>
+
+              <rect x="206" y="266" width="268" height="104" rx="3" fill="#fff" stroke="var(--line-strong)"/>
+              <g fill="rgba(16,24,48,.13)">
+                <rect x="222" y="322" width="16" height="30"/>
+                <rect x="252" y="306" width="16" height="46"/>
+                <rect x="282" y="330" width="16" height="22"/>
+                <rect x="312" y="296" width="16" height="56"/>
+                <rect x="342" y="314" width="16" height="38"/>
+                <rect x="372" y="288" width="16" height="64"/>
+                <rect x="402" y="308" width="16" height="44"/>
+              </g>
+              <rect x="432" y="282" width="16" height="70" fill="var(--marker)" stroke="var(--ink)"/>
+              <path d="M218 352H462" stroke="var(--ink-soft)"/>
+
+              <rect x="206" y="384" width="268" height="52" rx="3" fill="#fff" stroke="var(--line-strong)"/>
+              <path d="M206 401H474M206 418H474" stroke="rgba(16,24,48,.09)"/>
+              <g fill="rgba(16,24,48,.2)">
+                <rect x="216" y="390" width="70" height="4" rx="2"/>
+                <rect x="340" y="390" width="34" height="4" rx="2"/>
+                <rect x="216" y="407" width="52" height="4" rx="2"/>
+                <rect x="340" y="407" width="44" height="4" rx="2"/>
+                <rect x="216" y="424" width="62" height="4" rx="2"/>
+                <rect x="340" y="424" width="28" height="4" rx="2"/>
+              </g>
+            </g>
+
+            <g class="bp-callouts">
+              <g>
+                <path d="M474 229h38v-25h24" fill="none" stroke="var(--blue)" stroke-width="1"/>
+                <circle cx="474" cy="229" r="2.6" fill="var(--blue)"/>
+                <text x="540" y="208" class="bp-callout" data-i18n="bp.numbers">your numbers</text>
+              </g>
+              <g>
+                <path d="M474 318h38v24h24" fill="none" stroke="var(--blue)" stroke-width="1"/>
+                <circle cx="474" cy="318" r="2.6" fill="var(--blue)"/>
+                <text x="540" y="347" class="bp-callout" data-i18n="bp.report">monday report</text>
+              </g>
+            </g>
+
+            <g class="bp-dim">
+              <path class="bp-draw bp-d3" pathLength="1" d="M110 486H490" stroke="var(--ink-soft)" stroke-width="1"/>
+              <path d="M110 478v16M490 478v16" stroke="var(--ink-soft)" stroke-width="1"/>
+              <path d="M110 486l9-4v8zM490 486l-9-4v8z" fill="var(--ink-soft)"/>
+              <text x="300" y="477" text-anchor="middle" class="bp-note" data-i18n="bp.done">handed over, working</text>
+            </g>
+
+            <g class="bp-stamp">
+              <path d="M110 512h150" stroke="var(--ink)" stroke-width="2"/>
+              <text x="110" y="532" class="bp-stamp-name">Gumbicp coding</text>
+              <text x="110" y="548" class="bp-mini" data-i18n="bp.rev">rev. a / custom build</text>
+            </g>
+          </svg>
+          <figcaption data-i18n="bp.fig">fig. 0. planned like a drawing, built like software.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- What I build -->
+    <section class="section" id="build">
+      <div class="shell">
+        <header class="sec-head">
+          <span class="folio" data-i18n="build.folio">sheet 02</span>
+          <div>
+            <h2 data-i18n="build.h2">What I build</h2>
+            <p class="sec-sub" data-i18n="build.sub">Three kinds of work, one approach: start from how you actually operate, then build the smallest thing that does the job well.</p>
+          </div>
+        </header>
+
+        <ul class="spec-list">
+          <li class="spec-row">
+            <h3 data-i18n="build.r1">Web applications</h3>
+            <p data-i18n="build.r1p">Customer-facing apps, client portals, and booking flows. Designed for the people who use them, not just the people who ordered them.</p>
+            <ul class="spec-examples">
+              <li data-i18n="build.r1e1">client portal</li>
+              <li data-i18n="build.r1e2">booking system</li>
+              <li data-i18n="build.r1e3">member area</li>
+            </ul>
+          </li>
+          <li class="spec-row">
+            <h3 data-i18n="build.r2">Internal tools</h3>
+            <p data-i18n="build.r2p">Admin panels, reporting screens, and data entry that match your process. Replace the spreadsheet everyone is afraid to touch.</p>
+            <ul class="spec-examples">
+              <li data-i18n="build.r2e1">operations dashboard</li>
+              <li data-i18n="build.r2e2">inventory tracker</li>
+              <li data-i18n="build.r2e3">approvals</li>
+            </ul>
+          </li>
+          <li class="spec-row">
+            <h3 data-i18n="build.r3">Automation &amp; utilities</h3>
+            <p data-i18n="build.r3p">Scripts and small apps that remove repetitive work — imports, exports, reminders, and the handoffs in between.</p>
+            <ul class="spec-examples">
+              <li data-i18n="build.r3e1">report generator</li>
+              <li data-i18n="build.r3e2">data sync</li>
+              <li data-i18n="build.r3e3">email workflows</li>
+            </ul>
+          </li>
+        </ul>
+
+        <p class="build-note" data-i18n="build.note">Not sure where your idea fits? Describe the problem. That’s enough to start.</p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="shell">
+        <header class="sec-head">
+          <span class="folio" data-i18n="about.folio">sheet 03</span>
+          <div>
+            <h2 data-i18n="about.h2">About me</h2>
+            <p class="sec-sub" data-i18n="about.sub">A one-person studio, on purpose.</p>
+          </div>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p data-i18n="about.p1">Gumbicp coding is me. I work directly with the person who has the problem — no account managers, no handoffs between departments. Most projects start with a conversation about how something works today and end with a small, working app.</p>
+            <p data-i18n="about.p2">I care about clear scope, explaining trade-offs in plain language, and software that keeps working after launch. If an idea is a bad one, I’ll say so before you pay for it. I work remotely, in Polish and English.</p>
+          </div>
+          <aside class="about-steps">
+            <h3 data-i18n="about.steps">How a project runs</h3>
+            <ol>
+              <li><span>01</span><p data-i18n="about.s1">You describe the job by email.</p></li>
+              <li><span>02</span><p data-i18n="about.s2">I reply with a plan, scope, and estimate.</p></li>
+              <li><span>03</span><p data-i18n="about.s3">I build it, you test it, we adjust before handover.</p></li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Examples -->
+    <section class="section" id="work">
+      <div class="shell">
+        <header class="sec-head">
+          <span class="folio" data-i18n="work.folio">sheet 04</span>
+          <div>
+            <h2 data-i18n="work.h2">Examples of what I build</h2>
+            <p class="sec-sub" data-i18n="work.sub">Representative builds, not templates. Your project starts from your requirements; these show the range.</p>
+          </div>
+        </header>
+
+        <div class="work-grid">
+          <!-- Featured: CNC simulator -->
+          <article class="project project-wide">
+            <figure class="project-fig">
+              <svg class="cnc-mock" viewBox="0 0 560 300" aria-hidden="true">
+                <rect x="8" y="8" width="544" height="284" rx="6" fill="#20262F" stroke="#0D1218"/>
+                <rect x="8" y="8" width="544" height="22" rx="6" fill="#171C23"/>
+                <text x="20" y="22.5" font-family="IBM Plex Mono, monospace" font-size="6.5" fill="#98A3B3">File    View    Configure    Diagnostic    Wizard    Operator    Help</text>
+
+                <rect x="20" y="40" width="106" height="26" rx="3" fill="#2B333E" stroke="#4B5563"/>
+                <text x="34" y="57" font-family="Bricolage Grotesque, sans-serif" font-size="12" fill="#E7ECF3">Pocket Mill</text>
+                <text x="140" y="51" font-family="IBM Plex Mono, monospace" font-size="5.5" fill="#7F8B9C">MACHINE READY</text>
+                <text x="140" y="62" font-family="IBM Plex Mono, monospace" font-size="8" fill="#DDE4EC">· idle</text>
+                <text x="520" y="59" font-family="IBM Plex Mono, monospace" font-size="13" fill="#7ED957">✓</text>
+                <path d="M20 72h520" stroke="#39424E"/>
+
+                <rect x="20" y="80" width="326" height="156" fill="#333C49" stroke="#525E6C"/>
+                <g stroke="#46515F" stroke-width="0.5" opacity=".55">
+                  <path d="M20 106h326M20 132h326M20 158h326M20 184h326M20 210h326"/>
+                  <path d="M52 80v156M84 80v156M116 80v156M148 80v156M180 80v156M212 80v156M244 80v156M276 80v156M308 80v156"/>
+                </g>
+
+                <g fill="none" stroke="#E8674F" stroke-width="0.8" opacity=".95">
+                  <path d="M58 156l88-30 142 44-88 32z"/>
+                  <path d="M58 156v38l88 32 142-44v-38"/>
+                  <path d="M146 126v38M200 188v38M288 170v38"/>
+                  <path d="M86 160l60-20 96 30-60 22z" opacity=".55"/>
+                </g>
+
+                <defs>
+                  <clipPath id="cncClip"><path d="M58 156l88-30 142 44-88 32z"/></clipPath>
+                </defs>
+                <g clip-path="url(#cncClip)" fill="none" stroke="#7BE05A" stroke-width="0.55" opacity=".9">
+                  <path d="M40 118l260 98"/>
+                  <path d="M40 126l260 98"/>
+                  <path d="M40 134l260 98"/>
+                  <path d="M40 142l260 98"/>
+                  <path d="M40 150l260 98"/>
+                  <path d="M40 158l260 98"/>
+                  <path d="M40 166l260 98"/>
+                  <path d="M40 174l260 98"/>
+                  <path d="M40 182l260 98"/>
+                  <path d="M40 190l260 98"/>
+                </g>
+                <g clip-path="url(#cncClip)" fill="none" stroke="#A4F07E" stroke-width="0.8">
+                  <path d="M56 166l16-6 8 6 12-6 8 6 14-6 8 6 14-6 8 6 14-6 8 6 14-6 8 6 16-6 8 6 14-6 8 6 14-6"/>
+                  <path d="M58 178l16-6 8 6 12-6 8 6 14-6 8 6 14-6 8 6 14-6 8 6 14-6 8 6 16-6 8 6 14-6 8 6 14-6"/>
+                  <path d="M60 190l16-6 8 6 12-6 8 6 14-6 8 6 14-6 8 6 14-6 8 6 14-6 8 6 16-6 8 6 14-6 8 6 12-6"/>
+                </g>
+                <circle cx="150" cy="146" r="3.2" fill="none" stroke="#C8F7B4" stroke-width="1"/>
+                <path d="M150 140v-8" stroke="#C8F7B4" stroke-width="0.8"/>
+
+                <g font-family="IBM Plex Mono, monospace">
+                  <text x="362" y="90" font-size="10" fill="#8B97A7">X</text>
+                  <text x="380" y="91" font-size="15" fill="#F2F5F9">0.0000</text>
+                  <text x="544" y="90" font-size="6.5" fill="#E7B44A" text-anchor="end">0.0000</text>
+                  <path d="M362 100h182" stroke="#424C59"/>
+                  <text x="362" y="118" font-size="10" fill="#8B97A7">Y</text>
+                  <text x="380" y="119" font-size="15" fill="#F2F5F9">0.0000</text>
+                  <text x="544" y="118" font-size="6.5" fill="#E7B44A" text-anchor="end">0.0000</text>
+                  <path d="M362 128h182" stroke="#424C59"/>
+                  <text x="362" y="146" font-size="10" fill="#8B97A7">Z</text>
+                  <text x="380" y="147" font-size="15" fill="#F2F5F9">0.0000</text>
+                  <text x="544" y="146" font-size="6.5" fill="#E7B44A" text-anchor="end">0.0000</text>
+                  <path d="M362 156h182" stroke="#424C59"/>
+                </g>
+
+                <rect x="362" y="166" width="182" height="34" fill="#2B333E" stroke="#424C59"/>
+                <text x="372" y="178" font-family="IBM Plex Mono, monospace" font-size="5.5" fill="#7F8B9C">TOOL</text>
+                <text x="372" y="192" font-family="IBM Plex Mono, monospace" font-size="9" fill="#E7ECF3">T1</text>
+                <text x="394" y="192" font-family="IBM Plex Mono, monospace" font-size="6.5" fill="#AAB5C4">0.2362 in</text>
+                <text x="472" y="192" font-family="IBM Plex Mono, monospace" font-size="6.5" fill="#AAB5C4">F 10.0</text>
+
+                <path d="M20 244h520" stroke="#39424E"/>
+                <g font-family="IBM Plex Mono, monospace" font-size="6" text-anchor="middle">
+                  <rect x="20" y="252" width="72" height="20" rx="2" fill="#3DBA5A"/>
+                  <text x="56" y="265" fill="#0E1A0F">CYCLE START</text>
+                  <rect x="98" y="252" width="66" height="20" rx="2" fill="#F2C94C"/>
+                  <text x="131" y="265" fill="#2A2208">FEED HOLD</text>
+                  <rect x="170" y="252" width="46" height="20" rx="2" fill="#D95B4A"/>
+                  <text x="193" y="265" fill="#FFFFFF">STOP</text>
+                  <rect x="222" y="252" width="52" height="20" rx="2" fill="#48525F"/>
+                  <text x="248" y="265" fill="#DDE4EC">RESET</text>
+                </g>
+                <text x="290" y="260" font-family="IBM Plex Mono, monospace" font-size="6.5" fill="#8B97A7">mounting-plate.nc</text>
+                <text x="290" y="272" font-family="IBM Plex Mono, monospace" font-size="6" fill="#C9D2DD">% (POCKET CNC — DEMO PART 100)  G54  in</text>
+                <text x="20" y="282" font-family="IBM Plex Mono, monospace" font-size="5.5" fill="#6F7B8B">DRAG ORBIT · SCROLL ZOOM · DOUBLE-CLICK ISO</text>
+              </svg>
+              <figcaption data-i18n="work.cnc.fig">fig. 1. simulator view</figcaption>
+            </figure>
+            <div class="project-body">
+              <h3 data-i18n="work.cnc.title">CNC program simulator</h3>
+              <p data-i18n="work.cnc.desc">Load a G-code file and see the toolpaths, stock, and axis moves in 3D before anything runs on a real machine.</p>
+              <dl class="project-specs">
+                <div><dt data-i18n="spec.for">for</dt><dd data-i18n="work.cnc.for">Machine shops &amp; makers</dd></div>
+                <div><dt data-i18n="spec.scope">scope</dt><dd data-i18n="work.cnc.scope">Desktop app</dd></div>
+                <div><dt data-i18n="spec.includes">includes</dt><dd data-i18n="work.cnc.inc">G-code import, 3D preview, cycle controls</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Task tracker -->
+          <article class="project">
+            <figure class="project-fig">
+              <svg viewBox="0 0 560 280" aria-hidden="true">
+                <rect x="16" y="16" width="528" height="248" rx="6" fill="#fff" stroke="var(--line-strong)"/>
+                <path d="M16 46H544" stroke="var(--line-strong)"/>
+                <rect x="30" y="27" width="120" height="12" rx="6" fill="none" stroke="var(--line-strong)"/>
+                <rect x="500" y="28" width="28" height="10" rx="2" fill="rgba(16,24,48,.14)"/>
+                <g>
+                  <rect x="36" y="64" width="70" height="6" rx="2" fill="var(--ink)"/>
+                  <rect x="200" y="64" width="70" height="6" rx="2" fill="var(--ink)"/>
+                  <rect x="364" y="64" width="70" height="6" rx="2" fill="var(--ink)"/>
+                </g>
+                <g fill="#FBFCFD" stroke="var(--line-strong)">
+                  <rect x="36" y="84" width="140" height="52" rx="3"/>
+                  <rect x="36" y="146" width="140" height="52" rx="3"/>
+                  <rect x="200" y="146" width="140" height="52" rx="3"/>
+                  <rect x="364" y="84" width="140" height="52" rx="3"/>
+                  <rect x="364" y="146" width="140" height="52" rx="3"/>
+                </g>
+                <rect x="200" y="84" width="140" height="52" rx="3" fill="var(--marker)" stroke="var(--ink)"/>
+                <g fill="rgba(16,24,48,.22)">
+                  <rect x="46" y="96" width="86" height="5" rx="2"/><rect x="46" y="108" width="54" height="4" rx="2"/><rect x="46" y="122" width="30" height="5" rx="2"/>
+                  <rect x="46" y="158" width="72" height="5" rx="2"/><rect x="46" y="170" width="90" height="4" rx="2"/><rect x="46" y="184" width="26" height="5" rx="2"/>
+                  <rect x="210" y="158" width="78" height="5" rx="2"/><rect x="210" y="170" width="50" height="4" rx="2"/><rect x="210" y="184" width="30" height="5" rx="2"/>
+                  <rect x="374" y="96" width="80" height="5" rx="2"/><rect x="374" y="108" width="60" height="4" rx="2"/><rect x="374" y="122" width="24" height="5" rx="2"/>
+                  <rect x="374" y="158" width="68" height="5" rx="2"/><rect x="374" y="170" width="84" height="4" rx="2"/><rect x="374" y="184" width="28" height="5" rx="2"/>
+                </g>
+                <g fill="none" stroke="rgba(16,24,48,.5)">
+                  <rect x="210" y="96" width="86" height="5" rx="2"/>
+                  <rect x="210" y="108" width="54" height="4" rx="2"/>
+                  <rect x="210" y="122" width="34" height="5" rx="2"/>
+                </g>
+                <rect x="36" y="216" width="140" height="30" rx="3" fill="none" stroke="rgba(16,24,48,.2)" stroke-dasharray="4 4"/>
+                <rect x="200" y="216" width="140" height="30" rx="3" fill="none" stroke="rgba(16,24,48,.2)" stroke-dasharray="4 4"/>
+                <rect x="364" y="216" width="140" height="30" rx="3" fill="none" stroke="rgba(16,24,48,.2)" stroke-dasharray="4 4"/>
+              </svg>
+              <figcaption data-i18n="work.tracker.fig">fig. 2. board view</figcaption>
+            </figure>
+            <div class="project-body">
+              <h3 data-i18n="work.tracker.title">Task &amp; project tracker</h3>
+              <p data-i18n="work.tracker.desc">A shared board for small teams: plan work, move cards, and see what’s due without another meeting.</p>
+              <dl class="project-specs">
+                <div><dt data-i18n="spec.for">for</dt><dd data-i18n="work.tracker.for">Small teams</dd></div>
+                <div><dt data-i18n="spec.scope">scope</dt><dd data-i18n="work.tracker.scope">Web app</dd></div>
+                <div><dt data-i18n="spec.includes">includes</dt><dd data-i18n="work.tracker.inc">Boards, due dates, reminders</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Client portal -->
+          <article class="project">
+            <figure class="project-fig">
+              <svg viewBox="0 0 560 280" aria-hidden="true">
+                <rect x="16" y="16" width="528" height="248" rx="6" fill="#fff" stroke="var(--line-strong)"/>
+                <path d="M150 16V264" stroke="var(--line-strong)"/>
+                <rect x="34" y="30" width="14" height="14" fill="var(--ink)"/>
+                <circle cx="84" cy="88" r="17" fill="none" stroke="var(--blue)"/>
+                <path d="M74 88a10 10 0 0 1 20 0" fill="none" stroke="var(--blue)"/>
+                <g fill="rgba(16,24,48,.22)">
+                  <rect x="64" y="116" width="40" height="4" rx="2"/>
+                  <rect x="34" y="146" width="72" height="4" rx="2"/>
+                  <rect x="34" y="164" width="54" height="4" rx="2"/>
+                  <rect x="34" y="182" width="64" height="4" rx="2"/>
+                </g>
+                <rect x="174" y="30" width="120" height="8" rx="2" fill="var(--ink)"/>
+                <g stroke="var(--line-strong)" fill="#FBFCFD">
+                  <rect x="174" y="60" width="338" height="34" rx="3"/>
+                  <rect x="174" y="108" width="338" height="34" rx="3"/>
+                  <rect x="174" y="156" width="338" height="34" rx="3"/>
+                  <rect x="174" y="204" width="338" height="34" rx="3"/>
+                </g>
+                <rect x="424" y="116" width="54" height="18" rx="9" fill="var(--marker)" stroke="var(--ink)"/>
+                <g fill="none" stroke="rgba(16,24,48,.45)">
+                  <rect x="188" y="70" width="14" height="11" rx="1"/><path d="M188 72l7 5 7-5"/>
+                  <rect x="188" y="118" width="14" height="11" rx="1"/><path d="M188 120l7 5 7-5"/>
+                  <rect x="188" y="166" width="14" height="11" rx="1"/><path d="M188 168l7 5 7-5"/>
+                  <rect x="188" y="214" width="14" height="11" rx="1"/><path d="M188 216l7 5 7-5"/>
+                </g>
+                <g fill="rgba(16,24,48,.2)">
+                  <rect x="214" y="68" width="110" height="4" rx="2"/><rect x="214" y="79" width="58" height="3" rx="1.5"/>
+                  <rect x="214" y="116" width="128" height="4" rx="2"/><rect x="214" y="127" width="48" height="3" rx="1.5"/>
+                  <rect x="214" y="164" width="96" height="4" rx="2"/><rect x="214" y="175" width="70" height="3" rx="1.5"/>
+                  <rect x="214" y="212" width="120" height="4" rx="2"/><rect x="214" y="223" width="54" height="3" rx="1.5"/>
+                </g>
+                <g fill="none" stroke="rgba(16,24,48,.4)">
+                  <rect x="488" y="72" width="8" height="7" rx="1"/><path d="M489.5 72v-2a2.5 2.5 0 0 1 5 0v2"/>
+                  <rect x="488" y="168" width="8" height="7" rx="1"/><path d="M489.5 168v-2a2.5 2.5 0 0 1 5 0v2"/>
+                  <rect x="488" y="216" width="8" height="7" rx="1"/><path d="M489.5 216v-2a2.5 2.5 0 0 1 5 0v2"/>
+                </g>
+              </svg>
+              <figcaption data-i18n="work.portal.fig">fig. 3. portal view</figcaption>
+            </figure>
+            <div class="project-body">
+              <h3 data-i18n="work.portal.title">Client portal</h3>
+              <p data-i18n="work.portal.desc">A private space where customers log in to check status, download files, and message you.</p>
+              <dl class="project-specs">
+                <div><dt data-i18n="spec.for">for</dt><dd data-i18n="work.portal.for">Studios &amp; agencies</dd></div>
+                <div><dt data-i18n="spec.scope">scope</dt><dd data-i18n="work.portal.scope">Web app</dd></div>
+                <div><dt data-i18n="spec.includes">includes</dt><dd data-i18n="work.portal.inc">Secure login, file sharing</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Booking -->
+          <article class="project">
+            <figure class="project-fig">
+              <svg viewBox="0 0 400 260" aria-hidden="true">
+                <rect x="16" y="16" width="368" height="228" rx="6" fill="#fff" stroke="var(--line-strong)"/>
+                <path d="M16 44H384" stroke="var(--line-strong)"/>
+                <rect x="32" y="26" width="76" height="7" rx="2" fill="var(--ink)"/>
+                <g stroke="var(--line-strong)" fill="#FBFCFD">
+                  <rect x="40" y="76" width="26" height="26"/><rect x="66" y="76" width="26" height="26"/><rect x="92" y="76" width="26" height="26"/><rect x="118" y="76" width="26" height="26"/><rect x="144" y="76" width="26" height="26"/>
+                  <rect x="40" y="102" width="26" height="26"/><rect x="66" y="102" width="26" height="26"/><rect x="92" y="102" width="26" height="26"/><rect x="118" y="102" width="26" height="26"/><rect x="144" y="102" width="26" height="26"/>
+                  <rect x="40" y="128" width="26" height="26"/><rect x="66" y="128" width="26" height="26"/><rect x="92" y="128" width="26" height="26"/><rect x="118" y="128" width="26" height="26"/><rect x="144" y="128" width="26" height="26"/>
+                  <rect x="40" y="154" width="26" height="26"/><rect x="66" y="154" width="26" height="26"/><rect x="92" y="154" width="26" height="26"/><rect x="118" y="154" width="26" height="26"/><rect x="144" y="154" width="26" height="26"/>
+                </g>
+                <rect x="92" y="102" width="26" height="26" fill="var(--blue)" stroke="var(--blue)"/>
+                <g stroke="var(--line-strong)" fill="#FBFCFD">
+                  <rect x="224" y="70" width="128" height="26" rx="3"/>
+                  <rect x="224" y="104" width="128" height="26" rx="3"/>
+                  <rect x="224" y="138" width="128" height="26" rx="3"/>
+                  <rect x="224" y="172" width="128" height="26" rx="3"/>
+                </g>
+                <rect x="224" y="104" width="128" height="26" rx="3" fill="var(--marker)" stroke="var(--ink)"/>
+                <g fill="rgba(16,24,48,.25)">
+                  <rect x="236" y="79" width="58" height="4" rx="2"/><rect x="236" y="113" width="66" height="4" rx="2"/>
+                  <rect x="236" y="147" width="48" height="4" rx="2"/><rect x="236" y="181" width="62" height="4" rx="2"/>
+                </g>
+                <rect x="40" y="200" width="64" height="18" rx="9" fill="none" stroke="var(--blue)"/>
+                <rect x="46" y="207" width="52" height="4" rx="2" fill="var(--blue)"/>
+              </svg>
+              <figcaption data-i18n="work.booking.fig">fig. 4. booking view</figcaption>
+            </figure>
+            <div class="project-body">
+              <h3 data-i18n="work.booking.title">Booking &amp; scheduling</h3>
+              <p data-i18n="work.booking.desc">Clients pick a free slot, get a confirmation, and you see the day at a glance.</p>
+              <dl class="project-specs">
+                <div><dt data-i18n="spec.for">for</dt><dd data-i18n="work.booking.for">Service businesses</dd></div>
+                <div><dt data-i18n="spec.scope">scope</dt><dd data-i18n="work.booking.scope">Web app + admin view</dd></div>
+                <div><dt data-i18n="spec.includes">includes</dt><dd data-i18n="work.booking.inc">Availability, confirmations</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Dashboard -->
+          <article class="project">
+            <figure class="project-fig">
+              <svg viewBox="0 0 400 260" aria-hidden="true">
+                <rect x="16" y="16" width="368" height="228" rx="6" fill="#fff" stroke="var(--line-strong)"/>
+                <path d="M16 44H384" stroke="var(--line-strong)"/>
+                <rect x="32" y="26" width="86" height="7" rx="2" fill="var(--ink)"/>
+                <g stroke="var(--line-strong)" fill="#FBFCFD">
+                  <rect x="32" y="58" width="100" height="46" rx="3"/>
+                  <rect x="148" y="58" width="100" height="46" rx="3"/>
+                  <rect x="264" y="58" width="100" height="46" rx="3"/>
+                </g>
+                <rect x="256" y="58" width="16" height="46" fill="var(--marker)"/>
+                <g fill="var(--ink)">
+                  <rect x="42" y="68" width="30" height="4" rx="2"/><rect x="42" y="82" width="48" height="9" rx="2"/>
+                  <rect x="158" y="68" width="30" height="4" rx="2"/><rect x="158" y="82" width="40" height="9" rx="2"/>
+                  <rect x="274" y="68" width="30" height="4" rx="2"/><rect x="274" y="82" width="44" height="9" rx="2"/>
+                </g>
+                <rect x="32" y="116" width="332" height="78" rx="3" fill="#FBFCFD" stroke="var(--line-strong)"/>
+                <path d="M40 184H356" stroke="var(--ink-soft)"/>
+                <g fill="rgba(16,24,48,.13)">
+                  <rect x="48" y="158" width="18" height="26"/>
+                  <rect x="82" y="146" width="18" height="38"/>
+                  <rect x="116" y="164" width="18" height="20"/>
+                  <rect x="150" y="134" width="18" height="50"/>
+                  <rect x="184" y="152" width="18" height="32"/>
+                  <rect x="218" y="124" width="18" height="60"/>
+                  <rect x="252" y="142" width="18" height="42"/>
+                </g>
+                <rect x="286" y="118" width="18" height="66" fill="var(--marker)" stroke="var(--ink)"/>
+                <rect x="32" y="204" width="332" height="28" rx="3" fill="#FBFCFD" stroke="var(--line-strong)"/>
+                <path d="M32 218H364" stroke="rgba(16,24,48,.09)"/>
+                <g fill="rgba(16,24,48,.2)">
+                  <rect x="44" y="210" width="60" height="4" rx="2"/><rect x="210" y="210" width="40" height="4" rx="2"/><rect x="320" y="210" width="24" height="4" rx="2"/>
+                </g>
+              </svg>
+              <figcaption data-i18n="work.dashboard.fig">fig. 5. metrics view</figcaption>
+            </figure>
+            <div class="project-body">
+              <h3 data-i18n="work.dashboard.title">Operations dashboard</h3>
+              <p data-i18n="work.dashboard.desc">Turns exported spreadsheets into live numbers, filters, and a report you can send on Monday.</p>
+              <dl class="project-specs">
+                <div><dt data-i18n="spec.for">for</dt><dd data-i18n="work.dashboard.for">Operations teams</dd></div>
+                <div><dt data-i18n="spec.scope">scope</dt><dd data-i18n="work.dashboard.scope">Internal tool</dd></div>
+                <div><dt data-i18n="spec.includes">includes</dt><dd data-i18n="work.dashboard.inc">KPIs, filters, CSV export</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="shell contact-inner">
+        <div class="contact-main">
+          <span class="folio contact-folio" data-i18n="contact.folio">sheet 05</span>
+          <h2 data-i18n="contact.h2">Tell me what you’re building.</h2>
+          <p class="contact-lede" data-i18n="contact.lede">
+            Describe the job in plain words. I’ll reply with questions, a rough
+            approach, and what it would take to build.
+          </p>
+          <a class="btn btn-solid btn-big" href="mailto:myslaw@gmx.com?subject=Project%20brief%20%E2%80%94%20Gumbicp%20coding" data-i18n="contact.cta">
+            Email myslaw@gmx.com
+          </a>
+          <p class="contact-note" data-i18n="contact.note">No forms, no discovery calls to book. Just email.</p>
+        </div>
+        <aside class="brief">
+          <h3 data-i18n="contact.brief">What to include</h3>
+          <ul>
+            <li data-i18n="contact.b1">what it should do</li>
+            <li data-i18n="contact.b2">who will use it</li>
+            <li data-i18n="contact.b3">when you need it</li>
+            <li data-i18n="contact.b4">any tools it must connect to</li>
+          </ul>
+          <p data-i18n="contact.briefNote">If you only have a rough idea, send that too.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="title-block">
+    <div class="shell tb-grid">
+      <div class="tb-brand">
+        <a class="brand" href="#top" aria-label="Gumbicp/coding, back to top" data-i18n-aria="brand.back">Gumbicp<span class="brand-sub">/coding</span></a>
+        <p data-i18n="footer.tagline">Custom software, drawn to spec.</p>
+      </div>
+      <div class="tb-field">
+        <span data-i18n="footer.contact">contact</span>
+        <a href="mailto:myslaw@gmx.com">myslaw@gmx.com</a>
+      </div>
+      <div class="tb-field">
+        <span data-i18n="footer.based">based in</span>
+        <p data-i18n="footer.basedValue">Poland, working remotely</p>
+      </div>
+      <div class="tb-field">
+        <span data-i18n="footer.sheet">sheet 05</span>
+        <p>© <span id="year">2026</span> Gumbicp coding</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
